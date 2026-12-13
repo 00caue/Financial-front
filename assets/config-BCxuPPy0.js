@@ -1,0 +1,1 @@
+import{S as e}from"./index-7t-z3B8o.js";var t=e(),n=({error:e})=>(0,t.jsx)(`div`,{className:`p-8 text-center text-destructive`,role:`alert`,children:e.message});export{n as errorComponent};

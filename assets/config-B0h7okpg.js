@@ -1,0 +1,1 @@
+import{S as e}from"./index-7t-z3B8o.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`p-8 text-center`,children:`Não encontrado.`});export{n as notFoundComponent};
